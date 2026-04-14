@@ -1,0 +1,106 @@
+.app-download {
+  background: var(--bg-section);
+}
+
+.app-download__inner {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  align-items: center;
+  gap: 64px;
+}
+
+.app-download__image {
+  display: flex;
+  justify-content: center;
+}
+
+.app-download__image img {
+  max-width: 360px;
+  width: 100%;
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-lg), 0 0 0 8px rgba(90,138,10,0.06);
+  transition: transform 0.4s ease;
+}
+
+.app-download__image img:hover {
+  transform: scale(1.025) translateY(-4px);
+}
+
+.app-download__desc {
+  font-size: 15.5px;
+  color: var(--text-muted);
+  line-height: 1.75;
+  margin: 20px 0 32px;
+}
+
+.app-download__stores {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.app-store-btn {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 13px 22px;
+  border-radius: 12px;
+  border: 2px solid;
+  transition: all var(--transition);
+  min-width: 160px;
+}
+
+.app-store-btn--play {
+  background: var(--navy);
+  border-color: var(--navy);
+  color: var(--white);
+}
+
+.app-store-btn--play:hover {
+  background: var(--navy-mid);
+  border-color: var(--navy-mid);
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+}
+
+.app-store-btn--apple {
+  background: var(--white);
+  border-color: var(--navy);
+  color: var(--navy);
+}
+
+.app-store-btn--apple:hover {
+  background: var(--navy);
+  color: var(--white);
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+}
+
+.app-store-btn__sub {
+  display: block;
+  font-size: 10.5px;
+  opacity: 0.75;
+  font-weight: 500;
+}
+
+.app-store-btn__name {
+  display: block;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+@media (max-width: 768px) {
+  .app-download__inner {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .app-download__image {
+    order: -1;
+  }
+
+  .app-download__image img {
+    max-width: 260px;
+  }
+}

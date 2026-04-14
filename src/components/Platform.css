@@ -1,0 +1,117 @@
+.platform {
+  background: var(--bg-section);
+}
+
+.platform__inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 72px;
+  align-items: center;
+}
+
+.platform__desc {
+  font-size: 16px;
+  color: var(--text-muted);
+  line-height: 1.75;
+  margin: 20px 0 36px;
+}
+
+.platform__features {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.platform__feature {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+}
+
+.platform__feature-icon {
+  flex-shrink: 0;
+  width: 52px;
+  height: 52px;
+  background: linear-gradient(135deg, var(--green) 0%, var(--green-mid) 100%);
+  border-radius: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 3px 10px rgba(90,138,10,0.28);
+}
+
+.platform__feature-title {
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 4px;
+  letter-spacing: -0.01em;
+}
+
+.platform__feature-desc {
+  font-size: 13px;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+.platform__image {
+  position: relative;
+}
+
+.platform__image img {
+  width: 100%;
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-lg);
+}
+
+.platform__badge {
+  position: absolute;
+  bottom: 28px;
+  right: -16px;
+  background: linear-gradient(135deg, var(--green-dark) 0%, var(--green) 100%);
+  border-radius: var(--radius);
+  padding: 18px 22px;
+  box-shadow: var(--shadow-green);
+  animation: fadeInUp 0.5s ease 0.3s both;
+}
+
+.platform__badge-inner {
+  display: flex;
+  flex-direction: column;
+}
+
+.platform__badge-num {
+  font-family: var(--font-display);
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--white);
+  line-height: 1;
+}
+
+.platform__badge-label {
+  font-size: 12px;
+  color: rgba(255,255,255,0.88);
+  font-weight: 500;
+  margin-top: 4px;
+}
+
+@media (max-width: 860px) {
+  .platform__inner {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .platform__image {
+    order: -1;
+  }
+
+  .platform__badge {
+    right: 16px;
+  }
+}
+
+@media (max-width: 540px) {
+  .platform__features {
+    grid-template-columns: 1fr;
+  }
+}
