@@ -9,8 +9,8 @@ export default function Hero() {
           <div className="section-label">
             <svg
               xmlns="http://www.w3.org/2000/svg"
-              width="16"
-              height="16"
+              width="14"
+              height="14"
               viewBox="0 0 16 16"
               fill="none"
             >
@@ -47,7 +47,7 @@ export default function Hero() {
             </a>
           </div>
 
-          <div className="hero__badges">
+          {/* <div className="hero__badges">
             <div className="hero__badge">
               <span className="hero__badge-num">12,000+</span>
               <span className="hero__badge-label">Students Enrolled</span>
@@ -62,7 +62,7 @@ export default function Hero() {
               <span className="hero__badge-num">100+</span>
               <span className="hero__badge-label">Courses</span>
             </div>
-          </div>
+          </div> */}
         </div>
 
         <div className="hero__image">

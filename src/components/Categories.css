@@ -1,5 +1,5 @@
 .categories {
-  background: var(--navy);
+  background: #FFFFFF;
 }
 
 .categories .section-label {
@@ -11,7 +11,7 @@
 }
 
 .categories .section-title {
-  color: var(--white);
+  color: #1a1a1a;
 }
 
 .categories__grid {

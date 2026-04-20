@@ -1,57 +1,154 @@
 .topbar {
-  background: #7fb413;
-  padding: 9px 0;
-  font-size: 12px;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  background-color: #7fb413;
+  min-height: 48px;
+  display: flex;
+  align-items: center;
+  font-family: "DM Sans", sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  transition:
+    background 0.3s ease,
+    border 0.3s ease,
+    box-shadow 0.3s ease,
+    transform 0.4s ease;
+  position: relative;
+  z-index: 100;
 }
 
 .topbar__inner {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  padding-inline: 20px;
   gap: 16px;
   flex-wrap: wrap;
+  width: 100%;
+  max-width: 100%
+    /*var(--max-width)*/
+  ;
+  margin: 0 5px;
 }
 
-.topbar__left,
-.topbar__right {
+/* ---- Left side ---- */
+.topbar__left {
   display: flex;
   align-items: center;
-  gap: 20px;
+  gap: 10px;
   flex-wrap: wrap;
 }
 
+/* Phone number list — inline */
+.topbar__phone-list {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  flex-wrap: wrap;
+}
+
+/* ---- Links ---- */
 .topbar__link {
-  color: rgba(255, 255, 255, 0.8);
+  color: #fff;
   display: flex;
   align-items: center;
   gap: 6px;
-  transition: color var(--transition);
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: opacity 0.3s ease;
+  white-space: nowrap;
 }
 
 .topbar__link:hover {
-  color: var(--white);
+  opacity: 0.85;
 }
 
+/* ---- CTA button ---- */
 .topbar__cta {
-  background: var(--green);
-  color: var(--white);
-  padding: 5px 14px;
-  border-radius: 4px;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #fff;
+  font-family: "DM Sans", sans-serif;
+  font-size: 14px;
   font-weight: 600;
-  font-size: 12px;
-  transition: background var(--transition);
+  /* padding: 7px 16px; */
+  text-decoration: none;
+  white-space: nowrap;
+  transition:
+    background 0.3s ease,
+    box-shadow 0.3s ease;
 }
 
 .topbar__cta:hover {
-  background: var(--green-dark);
+  background: rgba(0, 0, 0, 0.28);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* ---- Right side ---- */
+.topbar__right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding-left: 36px;
+}
+
+.topbar__link,
+.topbar__cta {
+  border-right: 1px solid #fff;
+  padding: 0 12px;
+}
+
+/* First items get left border */
+.topbar__right,
+.topbar__left {
+  border-left: 1px solid #fff;
+}
+
+/* ============================================================
+   RESPONSIVE — mirrors real site Elementor hidden classes
+   elementor-hidden-mobile = hidden below 767px
+   ============================================================ */
+
+/* Tablet: hide phone list, show only CTA + email */
+@media (max-width: 1024px) {
+  .topbar__inner {
+    padding-inline: 16px;
+  }
 }
 
 @media (max-width: 768px) {
+  .topbar {
+    min-height: auto;
+    padding: 10px 0;
+  }
+
   .topbar__inner {
     justify-content: center;
   }
+
+  /* Hide phone numbers and right column on mobile */
+  .topbar__phone-list,
   .topbar__right {
     display: none;
+  }
+
+  /* CTA stays centred on mobile */
+  .topbar__cta {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  .topbar {
+    padding: 8px 0;
+  }
+
+  .topbar__cta {
+    font-size: 12px;
+    padding: 6px 12px;
   }
 }
