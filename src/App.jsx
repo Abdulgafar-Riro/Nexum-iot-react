@@ -1,31 +1,40 @@
-import React from "react";
-import { BrowserRouter, Routes, Route } from "react-router-dom";
-import "./styles/global.css";
+import React from 'react';
+import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import './styles/global.css';
 
-import Topbar from "./components/Topbar";
-import Navbar from "./components/Navbar";
-import Footer from "./components/Footer";
-import WhatsAppBtn from "./components/WhatsAppBtn";
+import { CartProvider } from './context/CartContext';
+import Topbar from './components/Topbar';
+import Navbar from './components/Navbar';
+import Footer from './components/Footer';
+import WhatsAppBtn from './components/WhatsAppBtn';
 
 // Home page sections
-import Hero from "./components/Hero";
-import FeaturesBanner from "./components/FeaturesBanner";
-import Categories from "./components/Categories";
-import Platform from "./components/Platform";
-import Testimonials from "./components/Testimonials";
-import CTABanner from "./components/CTABanner";
-import AppDownload from "./components/AppDownload";
-import Stats from "./components/Stats";
-import AlumniCarousel from "./components/AlumniCarousel";
-import Partners from "./components/Partners";
-import NewsSection from "./components/NewsSection";
+import Hero from './components/Hero';
+import FeaturesBanner from './components/FeaturesBanner';
+import Categories from './components/Categories';
+import Platform from './components/Platform';
+import Testimonials from './components/Testimonials';
+import CTABanner from './components/CTABanner';
+import AppDownload from './components/AppDownload';
+import Stats from './components/Stats';
+import AlumniCarousel from './components/AlumniCarousel';
+import Partners from './components/Partners';
+import NewsSection from './components/NewsSection';
 
 // Inner pages
-import AboutPage from "./pages/AboutPage";
-import ICANPage from "./pages/ICANPage";
-import ATSPage from "./pages/ATSPage";
-import ContactPage from "./pages/ContactPage";
-import CoursesPage from "./pages/CoursesPage";
+import AboutPage from './pages/AboutPage';
+import ICANPage from './pages/ICANPage';
+import ATSPage from './pages/ATSPage';
+import ContactPage from './pages/ContactPage';
+import CoursesPage from './pages/CoursesPage';
+import LoginPage from './pages/LoginPage';
+import SignupPage from './pages/SignupPage';
+import CartPage from './pages/CartPage';
+import BlogNewsPage from './pages/BlogNewsPage';
+import ICANResultsPage from './pages/ICANResultsPage';
+import ATSResultsPage from './pages/ATSResultsPage';
+import ICANResourcesPage from './pages/ICANResourcesPage';
+import ATSResourcesPage from './pages/ATSResourcesPage';
 
 function HomePage() {
   return (
@@ -57,6 +66,14 @@ function Layout() {
         <Route path="/ats" element={<ATSPage />} />
         <Route path="/contact" element={<ContactPage />} />
         <Route path="/courses" element={<CoursesPage />} />
+        <Route path="/login" element={<LoginPage />} />
+        <Route path="/signup" element={<SignupPage />} />
+        <Route path="/cart" element={<CartPage />} />
+        <Route path="/blog-news" element={<BlogNewsPage />} />
+        <Route path="/ican-results" element={<ICANResultsPage />} />
+        <Route path="/ats-results" element={<ATSResultsPage />} />
+        <Route path="/ican-resources" element={<ICANResourcesPage />} />
+        <Route path="/ats-resources" element={<ATSResourcesPage />} />
         {/* Fallback — redirect unknown paths to home */}
         <Route path="*" element={<HomePage />} />
       </Routes>
@@ -69,7 +86,9 @@ function Layout() {
 export default function App() {
   return (
     <BrowserRouter>
-      <Layout />
+      <CartProvider>
+        <Layout />
+      </CartProvider>
     </BrowserRouter>
   );
 }

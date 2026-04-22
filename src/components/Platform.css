@@ -1,5 +1,15 @@
 .platform {
   background: var(--bg-section);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.section-heading {
+  width: 800px;
+  text-align: center;
 }
 
 .platform__inner {
@@ -30,14 +40,30 @@
 
 .platform__feature-icon {
   flex-shrink: 0;
-  width: 52px;
-  height: 52px;
+  width: 60px;
+  height: 60px;
   background: linear-gradient(135deg, var(--green) 0%, var(--green-mid) 100%);
-  border-radius: 13px;
+  border-radius: 50%;
   display: flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 3px 10px rgba(90,138,10,0.28);
+  box-shadow: 0 3px 10px rgba(90, 138, 10, 0.28);
+}
+
+.icon-0 {
+  background: linear-gradient(135deg, #00c853, #64dd17);
+}
+
+.icon-1 {
+  background: linear-gradient(135deg, #2962ff, #448aff);
+}
+
+.icon-2 {
+  background: linear-gradient(135deg, #ff6d00, #ffab40);
+}
+
+.icon-3 {
+  background: linear-gradient(135deg, #aa00ff, #d500f9);
 }
 
 .platform__feature-title {
@@ -64,35 +90,9 @@
   box-shadow: var(--shadow-lg);
 }
 
-.platform__badge {
-  position: absolute;
-  bottom: 28px;
-  right: -16px;
-  background: linear-gradient(135deg, var(--green-dark) 0%, var(--green) 100%);
-  border-radius: var(--radius);
-  padding: 18px 22px;
-  box-shadow: var(--shadow-green);
-  animation: fadeInUp 0.5s ease 0.3s both;
-}
-
 .platform__badge-inner {
   display: flex;
   flex-direction: column;
-}
-
-.platform__badge-num {
-  font-family: var(--font-display);
-  font-size: 28px;
-  font-weight: 700;
-  color: var(--white);
-  line-height: 1;
-}
-
-.platform__badge-label {
-  font-size: 12px;
-  color: rgba(255,255,255,0.88);
-  font-weight: 500;
-  margin-top: 4px;
 }
 
 @media (max-width: 860px) {
@@ -105,13 +105,8 @@
     order: -1;
   }
 
-  .platform__badge {
-    right: 16px;
+  @media (max-width: 540px) {
+    .platform__features {
+      grid-template-columns: 1fr;
+    }
   }
-}
-
-@media (max-width: 540px) {
-  .platform__features {
-    grid-template-columns: 1fr;
-  }
-}

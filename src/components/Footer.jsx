@@ -1,6 +1,20 @@
 import React from "react";
+import { Link } from "react-router-dom";
 import { footerCourseLinks, footerCompanyLinks } from "../data/siteData";
 import "./Footer.css";
+
+const FooterLink = ({ href, children, className }) => {
+  const isInternal = href.startsWith("/");
+  return isInternal ? (
+    <Link to={href} className={className}>
+      {children}
+    </Link>
+  ) : (
+    <a href={href} target="_blank" rel="noreferrer" className={className}>
+      {children}
+    </a>
+  );
+};
 
 export default function Footer() {
   return (
@@ -92,14 +106,9 @@ export default function Footer() {
             <ul className="footer__links">
               {footerCourseLinks.map((l) => (
                 <li key={l.label}>
-                  <a
-                    href={l.href}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="footer__link"
-                  >
+                  <FooterLink href={l.href} className="footer__link">
                     {l.label}
-                  </a>
+                  </FooterLink>
                 </li>
               ))}
             </ul>
@@ -111,14 +120,9 @@ export default function Footer() {
             <ul className="footer__links">
               {footerCompanyLinks.map((l) => (
                 <li key={l.label}>
-                  <a
-                    href={l.href}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="footer__link"
-                  >
+                  <FooterLink href={l.href} className="footer__link">
                     {l.label}
-                  </a>
+                  </FooterLink>
                 </li>
               ))}
             </ul>
@@ -128,21 +132,22 @@ export default function Footer() {
           <div className="footer__col">
             <h4 className="footer__heading">Contact Us</h4>
             <p className="footer__contact-note">
-              For any inquiries, contact us at:
+              For any inquiries,
+              <br />
+              contact us at:
             </p>
             <address className="footer__address">
-              5th Floor, ICAN-BOI, ICAN Office,
+              Nigeria office is located at 5th Floor, ICAN-BOI, ICAN Office,
               <br />
-              82, Muritala Muhammed Way,
+              82, Muritala Muhammed Way, Ebute-Metta, Lagos.
               <br />
-              Ebute-Metta, Lagos.
+              We are available from Mondays to Thursdays
               <br />
-              <br />
-              Mon–Thu, 9:00am – 4:00pm
+              From 9:00am to 4:00pm
             </address>
             <div className="footer__contact-links">
               <a
-                href="mailto:info@icanonlinetutors.com"
+                href="mailto:admin@icanonlinetutors.com"
                 className="footer__contact-link"
               >
                 <svg
@@ -153,7 +158,7 @@ export default function Footer() {
                 >
                   <path d="M464 64H48C21.49 64 0 85.49 0 112v288c0 26.51 21.49 48 48 48h416c26.51 0 48-21.49 48-48V112c0-26.51-21.49-48-48-48zm0 48v40.805c-22.422 18.259-58.168 46.651-134.587 106.49-16.841 13.247-50.201 45.072-73.413 44.701-23.208.375-56.579-31.459-73.413-44.701C106.18 199.465 70.425 171.067 48 152.805V112h416z" />
                 </svg>
-                info@icanonlinetutors.com
+                admin@icanonlinetutors.com
               </a>
               <a
                 href="https://wa.me/2347044576011"

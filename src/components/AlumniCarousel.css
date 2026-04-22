@@ -31,7 +31,7 @@
 
 .alumni__track {
   display: flex;
-  gap: 32px;
+  gap: 200px;
   animation: scroll 22s linear infinite;
   width: max-content;
 }
@@ -41,13 +41,18 @@
 }
 
 @keyframes scroll {
-  from { transform: translateX(0); }
-  to { transform: translateX(-50%); }
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
 }
 
 .alumni__logo {
-  width: 148px;
-  height: 84px;
+  width: 158px;
+  height: 100%;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -66,15 +71,44 @@
 }
 
 .alumni__logo img {
-  max-height: 50px;
+  max-height: 100px;
   max-width: 100%;
   object-fit: contain;
-  filter: grayscale(1);
-  opacity: 0.55;
   transition: all var(--transition);
 }
 
-.alumni__logo:hover img {
-  filter: grayscale(0);
-  opacity: 1;
+@media (max-width: 768px) {
+  .alumni__logo {
+    width: 120px;
+    height: 70px;
+    padding: 10px 14px;
+  }
+
+  .alumni__track {
+    gap: 20px;
+  }
+
+  .alumni__track-wrapper::before,
+  .alumni__track-wrapper::after {
+    width: 60px;
+  }
+}
+
+/* Screen-reader only list — visually hidden */
+.alumni__sr-list {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+  list-style: none;
+}
+
+.alumni__title {
+  text-align: center;
+  margin-bottom: 48px;
 }

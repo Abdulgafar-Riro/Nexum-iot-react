@@ -32,12 +32,12 @@
   flex-shrink: 0;
   width: 60px;
   height: 60px;
-  background: linear-gradient(135deg, var(--green) 0%, var(--green-mid) 100%);
+  background: #7FB41333;
   border-radius: 14px;
   display: flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 4px 12px rgba(90,138,10,0.3);
+  box-shadow: 0 4px 12px rgba(90, 138, 10, 0.3);
 }
 
 .features-banner__title {
