@@ -6,6 +6,7 @@
   color: #fff;
   text-align: center;
 }
+
 .ican-hero h2 {
   font-size: clamp(1.4rem, 4vw, 2.2rem);
   font-weight: 700;
@@ -19,6 +20,7 @@
   padding: 60px 0;
   background: #fff;
 }
+
 .ican-benefits__title {
   font-size: 1.6rem;
   font-weight: 700;
@@ -26,17 +28,20 @@
   margin-bottom: 32px;
   text-align: center;
 }
+
 .ican-benefits__grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 24px;
 }
+
 .ican-benefit__card {
   background: #f4f8ec;
   border-radius: 12px;
   padding: 28px 24px;
   border-left: 4px solid #7FB413;
 }
+
 .ican-benefit__icon-wrap {
   width: 44px;
   height: 44px;
@@ -47,10 +52,12 @@
   justify-content: center;
   margin-bottom: 14px;
 }
+
 .ican-benefit__icon {
   color: #fff;
   font-size: 1rem;
 }
+
 .ican-benefit__card h3 {
   font-size: 1.05rem;
   font-weight: 700;
@@ -58,6 +65,7 @@
   margin-bottom: 8px;
   text-transform: capitalize;
 }
+
 .ican-benefit__card p {
   font-size: 0.93rem;
   line-height: 1.65;
@@ -81,6 +89,7 @@
   margin: 0 auto 40px;
   flex-wrap: wrap;
 }
+
 .ican-tab {
   padding: 10px 24px;
   border: none;
@@ -94,11 +103,13 @@
   transition: background 0.2s, color 0.2s;
   white-space: nowrap;
 }
+
 .ican-tab--active {
   background: #7FB413;
   color: #fff;
   font-weight: 700;
 }
+
 .ican-tab:hover:not(.ican-tab--active) {
   background: #d4ecad;
 }
@@ -108,12 +119,14 @@
   text-align: center;
   margin-bottom: 36px;
 }
+
 .ican-level__head h2 {
   font-size: 1.5rem;
   font-weight: 700;
   color: #1a1a1a;
   margin-bottom: 8px;
 }
+
 .ican-level__head p {
   font-size: 0.97rem;
   color: #666;
@@ -126,6 +139,7 @@
   gap: 20px;
   align-items: stretch;
 }
+
 .ican-plan {
   background: #fff;
   border-radius: 14px;
@@ -135,14 +149,17 @@
   flex-direction: column;
   transition: box-shadow 0.2s;
 }
+
 .ican-plan:hover {
-  box-shadow: 0 6px 24px rgba(127,180,19,0.15);
+  box-shadow: 0 6px 24px rgba(127, 180, 19, 0.15);
 }
+
 .ican-plan--highlight {
   border-color: #7FB413;
-  box-shadow: 0 4px 20px rgba(127,180,19,0.2);
+  box-shadow: 0 4px 20px rgba(127, 180, 19, 0.2);
   position: relative;
 }
+
 .ican-plan--highlight::before {
   content: 'Popular';
   position: absolute;
@@ -157,39 +174,47 @@
   border-radius: 50px;
   letter-spacing: 0.5px;
 }
+
 .ican-plan--enterprise {
   background: #1a1a1a;
   color: #fff;
   border-color: #1a1a1a;
 }
+
 .ican-plan__head {
   margin-bottom: 20px;
   padding-bottom: 16px;
   border-bottom: 1px solid #f0f0f0;
 }
+
 .ican-plan--enterprise .ican-plan__head {
   border-bottom-color: #333;
 }
+
 .ican-plan__name {
   font-size: 1.05rem;
   font-weight: 700;
   color: #1a1a1a;
   margin-bottom: 6px;
 }
+
 .ican-plan--enterprise .ican-plan__name {
   color: #fff;
 }
+
 .ican-plan__price {
   font-size: 1.2rem;
   font-weight: 700;
   color: #7FB413;
 }
+
 .ican-plan__price span {
   font-size: 0.85rem;
   font-weight: 400;
   color: #888;
   margin-left: 2px;
 }
+
 .ican-plan__tailored {
   font-size: 0.9rem;
   color: #aaa;
@@ -205,6 +230,7 @@
   flex-direction: column;
   gap: 8px;
 }
+
 .ican-plan__features li {
   display: flex;
   align-items: flex-start;
@@ -213,21 +239,26 @@
   line-height: 1.4;
   color: #444;
 }
+
 .ican-plan--enterprise .ican-plan__features li {
   color: #ccc;
 }
+
 .ican-plan__feature--no {
   color: #999 !important;
 }
+
 .ican-plan__icon {
   flex-shrink: 0;
   font-weight: 700;
   font-size: 0.9rem;
   margin-top: 1px;
 }
+
 .ican-plan__icon--check {
   color: #7FB413;
 }
+
 .ican-plan__icon--x {
   color: #e53e3e;
 }
@@ -243,9 +274,11 @@
   margin-top: auto;
   transition: opacity 0.2s;
 }
+
 .ican-plan__btn:hover {
   opacity: 0.88;
 }
+
 .btn-outline-green {
   border: 2px solid #7FB413;
   color: #7FB413;
@@ -258,13 +291,16 @@
     grid-template-columns: repeat(2, 1fr);
   }
 }
+
 @media (max-width: 700px) {
   .ican-plans__grid {
     grid-template-columns: 1fr;
   }
+
   .ican-benefits__grid {
     grid-template-columns: 1fr;
   }
+
   .ican-tabs {
     justify-content: center;
   }

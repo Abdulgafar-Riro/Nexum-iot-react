@@ -16,6 +16,7 @@
 .navbar__inner {
   display: flex;
   align-items: center;
+  justify-content: space-around;
   margin: 0 auto;
   padding: 19px 30px;
   gap: 0;
