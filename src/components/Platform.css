@@ -1,15 +1,10 @@
 .platform {
   background: var(--bg-section);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
 }
 
-
-.section-heading {
-  width: 800px;
-  text-align: center;
+.platform__header {
+  max-width: 720px;
+  margin-bottom: 52px;
 }
 
 .platform__inner {
@@ -23,13 +18,13 @@
   font-size: 16px;
   color: var(--text-muted);
   line-height: 1.75;
-  margin: 20px 0 36px;
+  margin-top: 16px;
 }
 
 .platform__features {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 20px;
+  gap: 24px;
 }
 
 .platform__feature {
@@ -40,9 +35,8 @@
 
 .platform__feature-icon {
   flex-shrink: 0;
-  width: 60px;
-  height: 60px;
-  background: linear-gradient(135deg, var(--green) 0%, var(--green-mid) 100%);
+  width: 56px;
+  height: 56px;
   border-radius: 50%;
   display: flex;
   align-items: center;
@@ -50,38 +44,22 @@
   box-shadow: 0 3px 10px rgba(90, 138, 10, 0.28);
 }
 
-.icon-0 {
-  background: linear-gradient(135deg, #00c853, #64dd17);
-}
-
-.icon-1 {
-  background: linear-gradient(135deg, #2962ff, #448aff);
-}
-
-.icon-2 {
-  background: linear-gradient(135deg, #ff6d00, #ffab40);
-}
-
-.icon-3 {
-  background: linear-gradient(135deg, #aa00ff, #d500f9);
-}
+.icon-0 { background: linear-gradient(135deg, #00c853, #64dd17); }
+.icon-1 { background: linear-gradient(135deg, #2962ff, #448aff); }
+.icon-2 { background: linear-gradient(135deg, #ff6d00, #ffab40); }
+.icon-3 { background: linear-gradient(135deg, #7fb413, #a8d42b); }
 
 .platform__feature-title {
   font-size: 14.5px;
   font-weight: 700;
   color: var(--navy);
   margin-bottom: 4px;
-  letter-spacing: -0.01em;
 }
 
 .platform__feature-desc {
   font-size: 13px;
   color: var(--text-muted);
-  line-height: 1.5;
-}
-
-.platform__image {
-  position: relative;
+  line-height: 1.55;
 }
 
 .platform__image img {
@@ -90,23 +68,15 @@
   box-shadow: var(--shadow-lg);
 }
 
-.platform__badge-inner {
-  display: flex;
-  flex-direction: column;
-}
-
 @media (max-width: 860px) {
   .platform__inner {
     grid-template-columns: 1fr;
     gap: 40px;
   }
+  .platform__image { order: -1; }
+  .platform__header { max-width: 100%; }
+}
 
-  .platform__image {
-    order: -1;
-  }
-
-  @media (max-width: 540px) {
-    .platform__features {
-      grid-template-columns: 1fr;
-    }
-  }
+@media (max-width: 540px) {
+  .platform__features { grid-template-columns: 1fr; }
+}

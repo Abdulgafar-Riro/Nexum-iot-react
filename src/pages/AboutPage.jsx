@@ -165,7 +165,7 @@ export default function AboutPage() {
           <div className="about-why__grid">
             {whyItems.map((item) => (
               <div key={item.title} className="about-why__card">
-                <div className="about-why__dot" />
+                <div className="about-why__dot" aria-hidden="true" />
                 <h3>{item.title}</h3>
                 <p>{item.desc}</p>
               </div>

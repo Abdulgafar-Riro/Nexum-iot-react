@@ -7,7 +7,7 @@ export default function Categories() {
     <section className="categories section">
       <div className="container">
         <div className="section-label">Our Courses Quick View</div>
-        <h2 className="section-title" style={{ marginBottom: 40 }}>
+        <h2 className="section-title categories__heading">
           Categories You Want to <span>Learn</span>
         </h2>
         <div className="categories__grid">

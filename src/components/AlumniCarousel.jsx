@@ -1,15 +1,12 @@
-import React from "react";
-import { alumni } from "../data/siteData";
-import "./AlumniCarousel.css";
+import React from 'react';
+import { alumni } from '../data/siteData';
+import './AlumniCarousel.css';
 
 export default function AlumniCarousel() {
   return (
-    <section className="alumni section">
+    <section className="alumni section" aria-label="Where our alumni work">
       <div className="container">
-        <h2
-          className="section-title"
-          style={{ textAlign: "center", marginBottom: 48 }}
-        >
+        <h2 className="section-title alumni__heading">
           Where Our <span>Alumni Work</span>
         </h2>
         <div className="alumni__track-wrapper">

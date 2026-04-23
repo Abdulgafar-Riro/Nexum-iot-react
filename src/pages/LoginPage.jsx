@@ -51,19 +51,19 @@ export default function LoginPage() {
             </p>
             <ul className="auth-brand__bullets">
               <li>
-                <span className="auth-brand__bullet-icon">✓</span>
+                <span className="auth-brand__bullet-icon"><svg width="14" height="14" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M16.7 5.3a1 1 0 0 0-1.4 0L8 12.6 4.7 9.3a1 1 0 0 0-1.4 1.4l4 4a1 1 0 0 0 1.4 0l8-8a1 1 0 0 0 0-1.4z" fill="#7fb413"/></svg></span>
                 Live &amp; recorded video lectures
               </li>
               <li>
-                <span className="auth-brand__bullet-icon">✓</span>
+                <span className="auth-brand__bullet-icon"><svg width="14" height="14" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M16.7 5.3a1 1 0 0 0-1.4 0L8 12.6 4.7 9.3a1 1 0 0 0-1.4 1.4l4 4a1 1 0 0 0 1.4 0l8-8a1 1 0 0 0 0-1.4z" fill="#7fb413"/></svg></span>
                 Certified, experienced tutors
               </li>
               <li>
-                <span className="auth-brand__bullet-icon">✓</span>
+                <span className="auth-brand__bullet-icon"><svg width="14" height="14" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M16.7 5.3a1 1 0 0 0-1.4 0L8 12.6 4.7 9.3a1 1 0 0 0-1.4 1.4l4 4a1 1 0 0 0 1.4 0l8-8a1 1 0 0 0 0-1.4z" fill="#7fb413"/></svg></span>
                 Study on any device, anytime
               </li>
               <li>
-                <span className="auth-brand__bullet-icon">✓</span>
+                <span className="auth-brand__bullet-icon"><svg width="14" height="14" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M16.7 5.3a1 1 0 0 0-1.4 0L8 12.6 4.7 9.3a1 1 0 0 0-1.4 1.4l4 4a1 1 0 0 0 1.4 0l8-8a1 1 0 0 0 0-1.4z" fill="#7fb413"/></svg></span>
                 95%+ student pass rate
               </li>
             </ul>

@@ -139,7 +139,7 @@ export default function CoursesPage() {
                   <p className="courses-card__count">{course.count}</p>
                   <p className="courses-card__desc">{course.desc}</p>
                   <span className="courses-card__cta">
-                    View Courses →
+                    View Courses <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
                   </span>
                 </div>
               </a>

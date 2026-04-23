@@ -3,12 +3,14 @@ import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import './styles/global.css';
 
 import { CartProvider } from './context/CartContext';
+import usePageTitle from './hooks/usePageTitle';
+import useScrollToTop from './hooks/useScrollToTop';
+import PageLoader from './components/PageLoader';
 import Topbar from './components/Topbar';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import WhatsAppBtn from './components/WhatsAppBtn';
 
-// Home page sections
 import Hero from './components/Hero';
 import FeaturesBanner from './components/FeaturesBanner';
 import Categories from './components/Categories';
@@ -21,7 +23,6 @@ import AlumniCarousel from './components/AlumniCarousel';
 import Partners from './components/Partners';
 import NewsSection from './components/NewsSection';
 
-// Inner pages
 import AboutPage from './pages/AboutPage';
 import ICANPage from './pages/ICANPage';
 import ATSPage from './pages/ATSPage';
@@ -35,6 +36,7 @@ import ICANResultsPage from './pages/ICANResultsPage';
 import ATSResultsPage from './pages/ATSResultsPage';
 import ICANResourcesPage from './pages/ICANResourcesPage';
 import ATSResourcesPage from './pages/ATSResourcesPage';
+import FAQsPage from './pages/FAQsPage';
 
 function HomePage() {
   return (
@@ -55,8 +57,10 @@ function HomePage() {
 }
 
 function Layout() {
+  usePageTitle();
   return (
     <>
+      <PageLoader />
       <Topbar />
       <Navbar />
       <Routes>
@@ -70,11 +74,11 @@ function Layout() {
         <Route path="/signup" element={<SignupPage />} />
         <Route path="/cart" element={<CartPage />} />
         <Route path="/blog-news" element={<BlogNewsPage />} />
+        <Route path="/faqs" element={<FAQsPage />} />
         <Route path="/ican-results" element={<ICANResultsPage />} />
         <Route path="/ats-results" element={<ATSResultsPage />} />
         <Route path="/ican-resources" element={<ICANResourcesPage />} />
         <Route path="/ats-resources" element={<ATSResourcesPage />} />
-        {/* Fallback — redirect unknown paths to home */}
         <Route path="*" element={<HomePage />} />
       </Routes>
       <Footer />

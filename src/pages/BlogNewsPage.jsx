@@ -132,7 +132,7 @@ export default function BlogNewsPage() {
               aria-label="Search blog posts"
             />
             {searchQuery && (
-              <button className="blog-search__clear" onClick={() => setSearchQuery('')} aria-label="Clear search">✕</button>
+              <button className="blog-search__clear" onClick={() => setSearchQuery('')} aria-label="Clear search"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
             )}
           </div>
         </div>
@@ -223,7 +223,7 @@ export default function BlogNewsPage() {
                             <span>{post.date}</span>
                           </div>
                           <a href={post.href} target="_blank" rel="noreferrer" className="blog-read-more blog-read-more--sm">
-                            Read More →
+                            Read More <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
                           </a>
                         </div>
                       </div>

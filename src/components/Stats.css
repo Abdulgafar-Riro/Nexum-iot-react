@@ -101,3 +101,18 @@
     padding: 28px 16px;
   }
 }
+
+.stats__label-badge {
+  justify-content: center;
+  color: rgba(255,255,255,0.7);
+  background: rgba(255,255,255,0.1);
+}
+
+.stats__title {
+  color: var(--white);
+  margin-top: 8px;
+}
+
+.stats__title span {
+  color: var(--green-mid);
+}

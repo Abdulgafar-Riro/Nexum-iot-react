@@ -74,7 +74,7 @@ export default function CartPage() {
                 ))}
               </div>
               <Link to="/courses" className="cart-cta-btn">
-                Browse More Courses →
+                Browse More Courses <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
               </Link>
             </div>
           </div>
@@ -120,7 +120,7 @@ export default function CartPage() {
               <h2>Your cart is empty</h2>
               <p>Looks like you haven't added any courses yet. Browse our catalogue and find the right prep for you.</p>
               <Link to="/courses" className="cart-cta-btn">
-                Browse Courses →
+                Browse Courses <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
               </Link>
             </div>
           ) : (
@@ -215,7 +215,7 @@ export default function CartPage() {
                         disabled={!coupon.trim() || couponApplied}
                         className="cart-coupon__apply"
                       >
-                        {couponApplied ? '✓ Applied' : 'Apply'}
+                        {couponApplied ? <><svg width="13" height="13" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M16.7 5.3a1 1 0 0 0-1.4 0L8 12.6 4.7 9.3a1 1 0 0 0-1.4 1.4l4 4a1 1 0 0 0 1.4 0l8-8a1 1 0 0 0 0-1.4z" fill="currentColor"/></svg> Applied</> : 'Apply'}
                       </button>
                     </div>
                     {couponError && <p id="coupon-msg" className="cart-coupon__error" role="alert">{couponError}</p>}

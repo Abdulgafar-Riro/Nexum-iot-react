@@ -1,0 +1,17 @@
+.page-loader {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  z-index: 9999;
+  pointer-events: none;
+}
+
+.page-loader__bar {
+  height: 100%;
+  background: linear-gradient(90deg, #7fb413, #a8d42b);
+  transition: width 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+  border-radius: 0 2px 2px 0;
+  box-shadow: 0 0 10px rgba(127, 180, 19, 0.6);
+}

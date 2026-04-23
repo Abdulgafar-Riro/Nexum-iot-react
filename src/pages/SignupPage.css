@@ -238,3 +238,8 @@
     grid-template-columns: 1fr;
   }
 }
+
+@media (max-width: 480px) {
+  .signup-steps-visual { flex-direction: column; gap: 8px; }
+  .signup-step-line { width: 2px; height: 24px; }
+}

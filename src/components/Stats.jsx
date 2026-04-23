@@ -39,10 +39,10 @@ export default function Stats() {
     <section className="stats">
       <div className="container">
         <div className="stats__header">
-          <div className="section-label" style={{ justifyContent: 'center' }}>
-            By the numbers
-          </div>
-          <h2 className="section-title" style={{ color: 'var(--white)', marginTop: 8 }}>Our Impact <span>at a Glance</span></h2>
+          <div className="section-label stats__label-badge">By the numbers</div>
+          <h2 className="section-title stats__title">
+            Our Impact <span>at a Glance</span>
+          </h2>
         </div>
         <div className="stats__grid">
           {stats.map((s) => (

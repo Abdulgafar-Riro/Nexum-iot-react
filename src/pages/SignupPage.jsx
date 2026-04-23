@@ -99,10 +99,10 @@ export default function SignupPage() {
               Join over 10,000 students who have passed their ICAN, ATS and ACCA exams with Nigeria's most trusted online tutoring platform.
             </p>
             <ul className="auth-brand__bullets">
-              <li><span className="auth-brand__bullet-icon">✓</span>Free access to preview lectures</li>
-              <li><span className="auth-brand__bullet-icon">✓</span>Structured exam study plans</li>
-              <li><span className="auth-brand__bullet-icon">✓</span>Mock exams &amp; past questions</li>
-              <li><span className="auth-brand__bullet-icon">✓</span>Community support &amp; mentorship</li>
+              <li><span className="auth-brand__bullet-icon"><svg width="14" height="14" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M16.7 5.3a1 1 0 0 0-1.4 0L8 12.6 4.7 9.3a1 1 0 0 0-1.4 1.4l4 4a1 1 0 0 0 1.4 0l8-8a1 1 0 0 0 0-1.4z" fill="#7fb413"/></svg></span>Free access to preview lectures</li>
+              <li><span className="auth-brand__bullet-icon"><svg width="14" height="14" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M16.7 5.3a1 1 0 0 0-1.4 0L8 12.6 4.7 9.3a1 1 0 0 0-1.4 1.4l4 4a1 1 0 0 0 1.4 0l8-8a1 1 0 0 0 0-1.4z" fill="#7fb413"/></svg></span>Structured exam study plans</li>
+              <li><span className="auth-brand__bullet-icon"><svg width="14" height="14" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M16.7 5.3a1 1 0 0 0-1.4 0L8 12.6 4.7 9.3a1 1 0 0 0-1.4 1.4l4 4a1 1 0 0 0 1.4 0l8-8a1 1 0 0 0 0-1.4z" fill="#7fb413"/></svg></span>Mock exams &amp; past questions</li>
+              <li><span className="auth-brand__bullet-icon"><svg width="14" height="14" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M16.7 5.3a1 1 0 0 0-1.4 0L8 12.6 4.7 9.3a1 1 0 0 0-1.4 1.4l4 4a1 1 0 0 0 1.4 0l8-8a1 1 0 0 0 0-1.4z" fill="#7fb413"/></svg></span>Community support &amp; mentorship</li>
             </ul>
             {/* Step indicator on brand panel */}
             <div className="signup-steps-visual">
@@ -139,8 +139,8 @@ export default function SignupPage() {
                 </div>
                 <h3>Account Created!</h3>
                 <p>Welcome to ICAN Online Tutors. Check your email to verify your account.</p>
-                <Link to="/login" className="auth-submit-btn" style={{ marginTop: 20, textDecoration: 'none', display: 'inline-flex' }}>
-                  Sign In Now →
+                <Link to="/login" className="auth-submit-btn auth-submit-btn--success-link">
+                  Sign In Now <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
                 </Link>
               </div>
             ) : (
